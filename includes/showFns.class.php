@@ -119,6 +119,18 @@ class showFns
         wp_reset_postdata();
 
         return $o;
-    }    
+    } 
+    
+    /**
+     * Retrieve the VBO URL from the Show meta data
+     * @param (int) Show Id
+     * @return (str) URL or NULL
+     */
+    static function getVboUrl( $showId )
+    {
+        if( $showId < 0 ) return "https://unitedplayers.vbotickets.com/subscriptions/9256";
+
+        return get_post_meta( $showId, 'vbo_url', TRUE );
+    }
 
 }

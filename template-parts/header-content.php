@@ -3,7 +3,7 @@
  * Header template part
  */
 $options            = get_option('performance_options');
-$shoppingCartString = renderShoppingCartLogo();
+$shoppingCartString = ''; //renderShoppingCartLogo();
 $override           = get_option('override'); 
 $display_next_season= get_option( 'display_next_season' );
 $title              = get_the_title();

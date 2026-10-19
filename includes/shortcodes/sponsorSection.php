@@ -17,7 +17,7 @@ function sponsorSection( $atts = [], $content = null, $tag = '' )
     $url    = get_the_post_thumbnail_url($sponsor->ID);
     $o      = <<<EOD
         <section class="sponsor-section">
-            <h3>$title</h3>
+            <h2>$title</h2>
             <div class="sponsor-section__wrapper">
                 <div class="sponsor-section--image">
                     <img src="$url" />

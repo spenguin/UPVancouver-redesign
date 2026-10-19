@@ -904,7 +904,6 @@ input[type=text] {
     border-radius: 0 0 5rem;
     width: 543px;
     margin-top: -140px;
-    justify-content: flex-start;
   }
 }
 @media screen and (min-width: 768px) {
@@ -1238,6 +1237,11 @@ input[type=text] {
 /** Order Table styles */
 .order-table td {
   border: 1px solid black;
+}
+
+/** Sponsor section styling */
+.sponsor-section img {
+  width: 100%;
 }
 
 /*# sourceMappingURL=style.css.map */

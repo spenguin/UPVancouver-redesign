@@ -32,7 +32,7 @@ function initialize()
 function custom_post_type()
 {
 
-    // Set UI labels for Custom Post Type Shows
+    // Set UI labels for Custom Post Type Performances
     $labels = array(
         'name'                => _x('Shows', 'Post Type General Name', 'upv'),
         'singular_name'       => _x('Show', 'Post Type Singular Name', 'upv'),
@@ -176,7 +176,7 @@ function custom_post_type()
         'capability_type'     => 'page',
     );
 
-    // Registering Custom Post Type member
+    // Registering Custom Post Type Blogs
     register_post_type('member', $args);   
     
     // Set UI labels for Custom Post Type Sponsor
@@ -227,7 +227,7 @@ function custom_post_type()
     );
 
     // Registering Custom Post Type Blogs
-    register_post_type('sponsor', $args);    
+    register_post_type('sponsor', $args);        
 }
 
 
@@ -247,20 +247,6 @@ function custom_taxonomy_type()
             'hierarchical'  => TRUE
         )
     );
-    register_taxonomy(
-        'level',
-        'sponsor',
-        array(
-            'labels'    => array(
-                'name'  => 'Levels',
-                'add_new_item'  => 'Add New Level',
-                'new_item_name' => 'New Level'
-            ),
-            'show_ui'   => TRUE,
-            'show_tagcloud' => FALSE,
-            'hierarchical'  => TRUE
-        )
-    );    
 }
 
 /**

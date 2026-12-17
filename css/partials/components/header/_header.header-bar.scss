@@ -9,14 +9,14 @@
         line-height: 60px;
     }
     a {
-        color: $UPVWhite;
+        color: $UPVTeal;
         display: block;
         text-align: center;
         font-size: 1rem;
         text-decoration: none;
         text-transform: uppercase;
         &:hover {
-            color: $UPVTeal;
+            color: $UPVLightTeal;
         }
     }
 }

@@ -54,6 +54,7 @@
             padding: 1rem 6% 3rem 6%;
             margin-left: -6%;
             margin-right: -6%;
+            height: fit-content;
             @include screen-greater-than(tablet) {
                 flex-direction: row;
                 padding: 1rem 26% 3rem 26%;

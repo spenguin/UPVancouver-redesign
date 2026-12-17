@@ -476,7 +476,7 @@ input[type=text] {
   }
 }
 .header-bar a {
-  color: #ffffff;
+  color: #5BB4BF;
   display: block;
   text-align: center;
   font-size: 1rem;
@@ -484,7 +484,7 @@ input[type=text] {
   text-transform: uppercase;
 }
 .header-bar a:hover {
-  color: #5BB4BF;
+  color: #dff7fa;
 }
 
 /** Anniversary style */
@@ -885,6 +885,7 @@ input[type=text] {
   padding: 1rem 6% 3rem 6%;
   margin-left: -6%;
   margin-right: -6%;
+  height: fit-content;
 }
 @media screen and (min-width: 768px) {
   .show-page__sidebar {

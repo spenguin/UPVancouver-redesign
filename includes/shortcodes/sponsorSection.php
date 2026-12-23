@@ -6,7 +6,7 @@ add_shortcode( 'sponsorSection', 'sponsorSection' );
 
 
 function sponsorSection( $atts = [], $content = null, $tag = '' )
-{var_dump($atts);
+{
     extract(shortcode_atts(array(
         'name'      => '',
         'title'     => '',

@@ -82,3 +82,12 @@
         }   
     } 
 }
+
+.show-image {
+    color: $UPVGrey;
+    font-size: 1.0rem;
+    font-style: italic;
+    img {
+        width: 100%;
+    }
+}

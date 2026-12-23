@@ -247,6 +247,22 @@ function custom_taxonomy_type()
             'hierarchical'  => TRUE
         )
     );
+
+    register_taxonomy(
+        'level',
+        'sponsor',
+        array(
+            'labels'    => array(
+                'name'  => 'Levels',
+                'add_new_item'  => 'Add New Level',
+                'new_item_name' => 'New Level'
+            ),
+            'show_ui'   => TRUE,
+            'show_tagcloud' => FALSE,
+            'hierarchical'  => TRUE
+        )
+    );
+
 }
 
 /**

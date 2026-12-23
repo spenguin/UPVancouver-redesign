@@ -21,6 +21,7 @@ require_once CORE_SHORTCODE . 'upv_delete_order.php';
 require_once CORE_SHORTCODE . 'upv_correct_order_notes.php';
 require_once CORE_SHORTCODE . 'correctTicketsSold.php';
 require_once CORE_SHORTCODE . 'sponsorSection.php';
+require_once CORE_SHORTCODE . 'showImage.php';
 
 
 \Shortcodes\initialize();

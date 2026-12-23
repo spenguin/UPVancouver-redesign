@@ -918,6 +918,15 @@ input[type=text] {
   }
 }
 
+.show-image {
+  color: #8A9DAC;
+  font-size: 1rem;
+  font-style: italic;
+}
+.show-image img {
+  width: 100%;
+}
+
 /* Ticket Sales stylesheet */
 /* .hidden {
     display: none;
